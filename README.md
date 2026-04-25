@@ -1,0 +1,2 @@
+# studyingproject
+ai study planner
